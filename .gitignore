@@ -105,6 +105,8 @@ celerybeat.pid
 
 # Environments
 .env
+.env.*
+!.env.example
 .venv
 .venv*
 env/
@@ -171,7 +173,11 @@ yarn-error.log
 /coverage
 /libpeerconnection.log
 /.playwright-cli
-/output
+/output/*
+!/output/dashboard.png
+!/output/security-logs.png
+!/output/qa-mobile-logs.png
+!/output/relatorio-bugs-qa.md
 testem.log
 /typings
 tmp*
@@ -185,3 +191,8 @@ Thumbs.db
 
 # A2A Inspector
 tools/a2a-inspector/
+
+# Playwright
+/test-results/
+/playwright-report/
+/.playwright-mcp/
