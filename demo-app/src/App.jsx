@@ -71,7 +71,7 @@ const LoginPage = ({ onLogin }) => {
           )}
 
           <button type="submit" className="btn btn-primary" style={{ width: '100%' }} id="login-button">
-            Initialize Connection
+            Entrar
           </button>
         </form>
         
